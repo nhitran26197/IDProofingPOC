@@ -95,7 +95,7 @@ export default function Home() {
             width={16}
             height={16}
           />
-          Go to nextjs.org hellofd  →
+          Go to nextjs.org hellofd again  →
         </a>
       </footer>
     </div>
